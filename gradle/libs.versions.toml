@@ -14,9 +14,9 @@ jdks-baseline = "17"
 annotations = "3.0.0"
 jpa = "3.2.0"
 inject = "2.0.1"
-jaxbApi = "4.0.5"
-jaxbRuntime = "4.0.9"
-jsonbApi = "3.0.2"
+jaxbApi = "4.0.6"
+jaxbRuntime = "4.0.10"
+jsonbApi = "3.0.4"
 jsonbRuntime = "3.0.5"
 
 # testLibs
